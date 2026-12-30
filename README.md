@@ -35,7 +35,7 @@ python -m ttml_kit.cli manifest
 ### 2. Ручная нормализация и упаковка (PowerShell)
 
 ```powershell
-python ttml_normalize.py --in "C:\Users\gggsn\Music\Test\Ado - Show.ttml" --out ".\Ado - Show_normalized.ttml"
+python ttml_normalize.py --in "C:\Users\Name\Music\Test\Ado - Show.ttml" --out ".\Ado - Show_normalized.ttml"
 .\build-ttml-aac.ps1 -TrackName "Ado - Show" -Lang "eng"
 ```
 
