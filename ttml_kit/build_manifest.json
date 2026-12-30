@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "tracks": [
+    {
+      "track_id": "Ado - Show",
+      "title": "Ado - Show",
+      "container_path": "C:\\Users\\Name\\PycharmProjects\\TTML Render for M4A\\Ado - Show [ttml].m4a",
+      "audio_source_path": "C:\\Users\\Name\\Music\\Test\\Ado - Show.m4a",
+      "ttml_source_path": "C:\\Users\\Name\\PycharmProjects\\TTML Render for M4A\\Ado - Show_normalized.ttml",
+      "normalized_ttml_path": "C:\\Users\\Name\\PycharmProjects\\TTML Render for M4A\\Ado - Show_normalized.ttml",
+      "lang": "eng",
+      "bitrate_kbps": 256,
+      "duration_sec": null,
+      "sha256": "a0b4178b9a09748f07962ce83c3aa4dc739a32ddc5180d8271790db9389f25be",
+      "has_cover": false,
+      "is_playable": true,
+      "report": {
+        "track": "Ado - Show",
+        "src_p": 56,
+        "dst_p": 57,
+        "sub_track_id": 2,
+        "audio_codec": "aac/mp4",
+        "stbl_ok": true,
+        "status": "warn_p_diff",
+        "message": "расхождение <p: 56 -> 57 (stbl ок)",
+        "dump_path": null,
+        "delta_p": 1
+      }
+    }
+  ]
+}
